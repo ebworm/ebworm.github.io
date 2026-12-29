@@ -40,3 +40,34 @@ pre{font: .85rem/1.45 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anyw
  li{break-inside:avoid}
  a{color:inherit;text-decoration:none}
 }
+
+.profile{display:grid;grid-template-columns:minmax(0,1fr) 8.8rem;column-gap:2rem;align-items:start;grid-template-rows:auto 1fr}
+.profile header{justify-content:flex-start;gap:.6rem 1.45rem;margin:0}
+.profile .portrait{grid-column:2;grid-row:1 / span 2}
+.portrait{width:100%;aspect-ratio:4/5;position:relative;overflow:hidden}
+.portrait img{position:absolute;max-width:none;width:146.127%;height:auto;left:-31.79%;top:-48.55%}
+.info{grid-column:1;align-self:start}
+.info p{margin:.75rem 0}
+.info address{line-height:1.55}
+.cv{margin:0;display:grid;row-gap:.54rem}
+.cv>div{display:grid;grid-template-columns:7.2rem minmax(0,1fr);column-gap:.7rem;align-items:baseline;break-inside:avoid}
+.cv dt{font-variant-numeric:tabular-nums}
+.cv dd{margin:0}
+#talks .cv{row-gap:1rem}
+@media(max-width:740px){
+ .profile{grid-template-columns:minmax(0,1fr) 7.1rem;column-gap:1.3rem}
+ .profile header{grid-column:1/-1;margin-bottom:.95rem;justify-content:space-between}
+ .profile .portrait{grid-column:2;grid-row:2}
+ .info{grid-column:1;grid-row:2}
+ .info p{margin-top:0}
+ .cv>div{grid-template-columns:6.5rem minmax(0,1fr)}
+}
+@media(max-width:535px){
+ .profile{display:flow-root}
+ .portrait{width:29%;float:right;margin:0 0 .55rem 1rem}
+ .info a{white-space:nowrap}
+ .cv>div{display:block}
+ .cv dt{font-weight:bold}
+ .cv{row-gap:.7rem}
+}
+@media print{.portrait{width:7rem}.profile{break-inside:avoid}}
