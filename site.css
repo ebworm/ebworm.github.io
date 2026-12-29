@@ -1,0 +1,42 @@
+html{font:112.5%/1.45 "Times New Roman",Times,serif;color:#111;background:white}
+html:lang(zh){font-size:106.25%;line-height:1.7;font-family:"Times New Roman",Times,"Songti SC","Noto Serif CJK SC","SimSun",serif}
+body{max-width:48rem;margin:2.25rem auto 4rem;padding:0 1.4rem}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:.6em;flex-wrap:wrap;margin-bottom:.85rem}
+h1,h2,h3{line-height:1.3}
+h1{font-size:1.88rem;margin:0}
+h1 span{font-size:.82em}
+h2{font-size:1.4rem;margin:1.45rem 0 .75rem}
+h3{font-size:1rem;margin:0}
+p{margin:.7rem 0}
+address{font-style:normal}
+button{font:inherit;padding:0;border:none;background:transparent;cursor:pointer}
+a,button{color:#123b95;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
+a:hover,button:hover{color:#711b2f}
+a:focus-visible,button:focus-visible{outline:2px solid #123b95;outline-offset:2px}
+ul{padding-left:1.3rem;margin:0}
+li{margin-bottom:.8rem}
+article{line-height:1.4}
+article p{line-height:1.55;margin:.45rem 0 .8rem}
+.refs{font-size:.94em}
+.refs span{display:inline-block;margin-left:.2em}
+.math{white-space:nowrap}
+.citation{margin:.7rem 0;font-size:.94rem}
+pre{font: .85rem/1.45 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:.5rem 0}
+[lang="zh-Hans"] article{line-height:1.5}
+[lang="zh-Hans"] h3{margin-bottom:.08rem}
+@media(max-width:600px){
+ html,html:lang(zh){font-size:105%}
+ body{padding:0 1.05rem;margin-top:1.3rem}
+ h1{font-size:1.52rem}
+ h2{font-size:1.3rem}
+ li{margin-bottom:1rem}
+ ul{padding-left:1.05rem}
+}
+@media(max-width:355px){h1{font-size:1.32rem}h1 span{font-size:.79em}body{padding:0 .8rem}}
+@media print{
+ html,html:lang(zh){font-size:11pt}
+ body{max-width:none;margin:0}
+ #language,.refs span,.citation,article p{display:none}
+ li{break-inside:avoid}
+ a{color:inherit;text-decoration:none}
+}
